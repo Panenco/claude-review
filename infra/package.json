@@ -12,6 +12,10 @@
     "@pulumi/gcp": "^9.35.1",
     "@pulumi/pulumi": "^3.259.0"
   },
+  "overrides": {
+    "@opentelemetry/resources@<2.12.1": "2.12.1",
+    "google-protobuf@<4.0.3": "4.0.3"
+  },
   "devDependencies": {
     "@types/node": "^24.0.0",
     "typescript": "^5.9.0"
