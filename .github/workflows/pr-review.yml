@@ -1128,7 +1128,7 @@ jobs:
         id: claude_run
         if: steps.cmd.outputs.proceed == 'true' && steps.guard.outputs.proceed == 'true'
         continue-on-error: true
-        uses: anthropics/claude-code-action@ac7e24bf2938964b8ab203e417a2773802392ddd # v1.0.146
+        uses: anthropics/claude-code-action@bbf0250c9672175517039bce8e01e0ec1dfc7b23 # v1.0.298
         env:
           REVIEW_BOT_USER: ${{ steps.review_identity.outputs.bot_user }}
           # From the GUARD, not prior_state: the guard clears it when the
